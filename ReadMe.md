@@ -1,3 +1,11 @@
+# Medical equipment tender API
+
+The LoopBack backend handles companies, hospital users and the tender process for medical equipment procurement.
+
+The API reference and installation guide accompany the controllers. The matching Angular application is in [E-tendering-FrontEnd](https://github.com/habiba1997/E-tendering-FrontEnd).
+
+---
+
 npm install --save @loopback/authenticationv
 npm install isemail
 
